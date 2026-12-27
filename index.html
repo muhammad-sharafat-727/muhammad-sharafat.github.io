@@ -3,204 +3,1733 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Sharafat | Software Engineer — Android, Flutter & AI</title>
-<meta name="description" content="Portfolio of Muhammad Sharafat, BSIT graduate from University of the Punjab, Android/Flutter developer and AI builder. Creator of SEHAT AI and AI Stitchifier.">
+<title>Muhammad Sharafat | Software Engineer — Android, Flutter &amp; AI</title>
+<meta name="description" content="Portfolio of Muhammad Sharafat, BSIT graduate from the University of the Punjab, Android/Flutter developer and AI builder. Creator of SEHAT AI and AI Stitchifier.">
+<meta name="theme-color" content="#050507">
+
+<!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Muhammad Sharafat | Software Engineer — Android, Flutter & AI">
-<meta property="og:description" content="Portfolio of Muhammad Sharafat, BSIT graduate from University of the Punjab, Android/Flutter developer and AI builder. Creator of SEHAT AI and AI Stitchifier.">
-<!-- TODO: add your site URL and a 1200x630 share image, then uncomment
-<meta property="og:url" content="">
-<meta property="og:image" content="">
-<meta property="og:image:alt" content="">
+<meta property="og:title" content="Muhammad Sharafat | Software Engineer — Android, Flutter &amp; AI">
+<meta property="og:description" content="Portfolio of Muhammad Sharafat, BSIT graduate from the University of the Punjab, Android/Flutter developer and AI builder. Creator of SEHAT AI and AI Stitchifier.">
+<!-- TODO: Add og:url with your live portfolio URL -->
+<!-- <meta property="og:url" content="https://example.com/"> -->
+<!-- TODO: Add og:image (1200×630 social preview image) -->
+<!-- <meta property="og:image" content="https://example.com/og-image.png"> -->
 <meta name="twitter:card" content="summary_large_image">
--->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238B5CF6'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%230A0A0F'%3EMS%3C/text%3E%3C/svg%3E">
+
+<!-- Favicon (inline SVG monogram) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238B5CF6'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3EMS%3C/text%3E%3C/svg%3E">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#0A0A0F;--text:#F4F4F5;--muted:#A1A1AA;--primary:#8B5CF6;--secondary:#06B6D4;--line:rgb(161 161 170/.22);--surface:rgb(161 161 170/.06);
---s1:8px;--s2:16px;--s3:24px;--s4:32px;--s6:48px;--s8:64px;--r1:8px;--r2:16px;
---head:'Plus Jakarta Sans',system-ui,sans-serif;--body:Inter,system-ui,sans-serif;--small:.875rem;--h3:1.25rem;--h2:clamp(1.75rem,4vw,2.5rem);color-scheme:dark}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--text);font:1rem/1.65 var(--body);overflow-wrap:break-word}
-[hidden]{display:none!important}
-h1,h2,h3{font-family:var(--head);line-height:1.2}h1{font-size:clamp(2.25rem,7vw,4.5rem);letter-spacing:-.02em}h2{font-size:var(--h2);margin-bottom:var(--s3)}h3{font-size:var(--h3);margin-bottom:var(--s1)}h4{font-size:var(--small);color:var(--secondary);margin-top:var(--s2)}
-a{color:inherit;text-underline-offset:3px}ul{padding-left:var(--s3);margin-top:var(--s1)}img{max-width:100%;height:auto}
-:focus-visible{outline:2px solid var(--secondary);outline-offset:3px}
-.skip{position:absolute;left:var(--s2);top:-80px;z-index:20;background:var(--primary);color:var(--bg);padding:var(--s1) var(--s2);border-radius:var(--r1)}.skip:focus{top:var(--s1)}
-.wrap{max-width:1140px;margin:auto;padding:0 var(--s3)}
-.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar{display:flex;justify-content:space-between;align-items:center;min-height:64px;gap:var(--s2)}
-.logo{font:800 1.125rem var(--head);text-decoration:none}
-.links{display:flex;align-items:center;gap:var(--s2);font-size:var(--small)}
-.links a{text-decoration:none;color:var(--muted);padding:var(--s1) 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
-.links a:hover,.links a.active{color:var(--text);border-color:var(--primary)}
-.menu{display:none;background:none;color:var(--text);font:600 var(--small) var(--body);border:1px solid var(--muted);border-radius:var(--r1);padding:var(--s1) var(--s2);cursor:pointer}
-.btn{display:inline-block;padding:12px var(--s3);border:1px solid var(--muted);border-radius:var(--r1);font-weight:600;text-decoration:none;text-align:center;transition:border-color .2s,filter .2s}
-.btn:hover{border-color:var(--secondary)}.btn.primary,.links .btn.primary{background:var(--primary);border-color:var(--primary);color:var(--bg)}.btn.primary:hover{filter:brightness(1.12)}.links .btn{padding:var(--s1) var(--s2)}
-.btns{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s3)}
-.hero{padding:var(--s8) 0;min-height:60vh;display:flex;align-items:center}.hero>.wrap{width:100%}
-.role{font:600 1.25rem/1.4 var(--head);color:var(--secondary);margin:var(--s2) 0}.lede,.sub,.lead{color:var(--muted);max-width:60ch}
-section{padding:var(--s8) 0;border-top:1px solid var(--line)}
-.case{display:grid;gap:var(--s4);background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--primary);border-radius:var(--r2);padding:var(--s4);margin-top:var(--s4)}
-.case:has(.shot:not([hidden])){grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}.shot{border-radius:var(--r1);border:1px solid var(--line)}
-.case p,.case ul{color:var(--muted);max-width:70ch}.case h3{font-size:1.5rem}
-.grid,.areas,.skills,.edu{display:grid;gap:var(--s3);grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:var(--s4)}
-.grid .card{border:1px solid var(--line);border-radius:var(--r2);padding:var(--s3);transition:border-color .2s}.grid .card:hover{border-color:var(--primary)}
-.card p,.card ul,.area p,.job ul,.minor{color:var(--muted)}.stack,.when{font-size:var(--small);color:var(--muted);margin-bottom:var(--s1)}.more{display:inline-block;margin-top:var(--s2);color:var(--secondary)}
-.minor-title{margin-top:var(--s6)}.minor{list-style:none;padding:0}.minor li{padding:var(--s1) 0;border-bottom:1px solid var(--line)}.minor b{color:var(--text)}
-.job{display:grid;grid-template-columns:200px 1fr;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line)}.org{color:var(--secondary);font-weight:600}
-.skills{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}.pills{display:flex;flex-wrap:wrap;gap:var(--s1)}.pill{border:1px solid var(--line);border-radius:var(--r1);padding:2px 12px;font-size:var(--small)}
-.split{display:grid;grid-template-columns:1.3fr 1fr;gap:var(--s6);align-items:start}.split .lead{font-size:var(--h3);color:var(--text);margin-bottom:var(--s2)}.split .sub{margin:0}
-.profile-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r2);padding:var(--s3)}.avatar{font:800 1.5rem var(--head);color:var(--primary);margin-bottom:var(--s1)}
-.fact{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s1);padding:var(--s1) 0;border-top:1px solid var(--line);font-size:var(--small)}.fact span{color:var(--muted)}.fact b{min-width:0;overflow-wrap:anywhere}
-.area{border-left:2px solid var(--secondary);padding-left:var(--s2)}
-.edu .card{border-left:2px solid var(--line);padding-left:var(--s3)}.cgpa{font:800 1.5rem var(--head)}
-#certifications .grid .card{border-width:1px 0 0;border-radius:0;padding:var(--s2) 0}.tag{font-size:var(--small);color:var(--secondary)}
-.contact{text-align:center}.contact p{color:var(--muted);max-width:52ch;margin:auto}.clinks{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s2);margin-top:var(--s4)}
-footer{border-top:1px solid var(--line);padding:var(--s4) var(--s2);text-align:center;color:var(--muted);font-size:var(--small)}
-@media(max-width:959px){.js .menu{display:block}.links{width:100%;flex-wrap:wrap;padding-bottom:var(--s2)}.bar{flex-wrap:wrap}.js .links{display:none;flex-direction:column;align-items:stretch}.js .links.open{display:flex}html:not(.js) .top{position:static}}
-@media(max-width:700px){.job,.split{grid-template-columns:minmax(0,1fr)}.job{gap:var(--s1)}.case{padding:var(--s3) var(--s2)}.wrap{padding:0 var(--s2)}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+/* ============================================================
+   1. RESET
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+img, svg { display: block; max-width: 100%; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+
+[hidden] { display: none !important; }
+
+/* ============================================================
+   2. DESIGN TOKENS
+   ============================================================ */
+:root {
+  /* Color — one background, two text colors, two accents */
+  --bg: #050507;
+  --text: #F8FAFC;
+  --text-muted: #A1A1AA;
+  --accent: #8B5CF6;          /* primary   */
+  --accent-2: #06B6D4;        /* secondary */
+
+  --gradient: linear-gradient(92deg, var(--accent), var(--accent-2));
+  --on-accent: #0B0118;       /* dark text on accent fills */
+
+  --surface: rgba(255, 255, 255, 0.035);
+  --surface-hover: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.20);
+
+  /* Spacing — 8px scale */
+  --s-1: 8px;
+  --s-2: 16px;
+  --s-3: 24px;
+  --s-4: 32px;
+  --s-5: 40px;
+  --s-6: 48px;
+  --s-8: 64px;
+  --s-10: 80px;
+  --s-12: 96px;
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Type — two families only */
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --fs-body: 1rem;            /* 16px */
+  --fs-small: 0.875rem;       /* 14px */
+  --fs-label: 0.8125rem;      /* 13px */
+  --fs-h1: clamp(2.5rem, 5.5vw, 3.75rem);
+  --fs-h2: clamp(1.75rem, 3.5vw, 2.5rem);
+  --fs-h3: 1.125rem;
+
+  /* Layout */
+  --maxw: 1120px;
+  --nav-h: 72px;
+  --section-pad: clamp(56px, 8vw, 96px);
+}
+
+/* ============================================================
+   3. BASE
+   ============================================================ */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection { background: var(--accent); color: #fff; }
+
+/* ============================================================
+   4. UTILITIES
+   ============================================================ */
+.wrap {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--s-3);
+}
+@media (max-width: 480px) {
+  .wrap { padding: 0 var(--s-2); }
+}
+
+.section { padding: var(--section-pad) 0; }
+section[id] { scroll-margin-top: calc(var(--nav-h) + 16px); }
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 200;
+  padding: 12px 20px;
+  border-radius: var(--r-md);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  transition: top .2s ease;
+}
+.skip-link:focus { top: 16px; }
+
+/* ============================================================
+   5. HEADER / NAV
+   ============================================================ */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  background: rgba(5, 5, 7, 0.82);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  height: var(--nav-h);
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--s-3);
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.logo b {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.logo-short { display: none; }
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nav-links li { display: flex; }
+
+.nav-links a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: var(--r-sm);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: color .2s ease, background-color .2s ease;
+}
+.nav-links a:hover { color: var(--text); background: var(--surface-hover); }
+.nav-links a.active { color: var(--text); background: var(--surface-hover); }
+
+.nav-resume {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-pill) !important;
+  padding: 9px 16px !important;
+  color: var(--text) !important;
+  font-weight: 600;
+}
+.nav-resume:hover { border-color: var(--accent-2); color: var(--accent-2) !important; background: transparent !important; }
+
+.nav-cta {
+  background: var(--gradient);
+  color: var(--on-accent) !important;
+  border-radius: var(--r-pill) !important;
+  padding: 10px 18px !important;
+  font-weight: 700;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.nav-cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, .30);
+  background: var(--gradient) !important;
+}
+
+/* Hamburger */
+.menu-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  transition: border-color .2s ease;
+}
+.menu-toggle:hover { border-color: var(--accent-2); }
+.menu-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform .2s ease, opacity .2s ease;
+}
+.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ============================================================
+   6. HERO
+   ============================================================ */
+.hero {
+  padding: calc(var(--nav-h) + clamp(48px, 8vw, 88px)) 0 clamp(48px, 6vw, 72px);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: var(--s-8);
+  align-items: center;
+}
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; gap: var(--s-6); }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--r-pill);
+  border: 1px solid rgba(6, 182, 212, .35);
+  background: rgba(6, 182, 212, .08);
+  color: var(--accent-2);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  margin-bottom: var(--s-3);
+}
+.badge .dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--accent-2);
+}
+
+.hero h1 {
+  font-size: var(--fs-h1);
+  margin-bottom: var(--s-2);
+}
+.hero h1 .grad {
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.role {
+  font-size: clamp(1.125rem, 2vw, 1.375rem);
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: var(--s-2);
+}
+
+.lede {
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 56ch;
+  margin-bottom: var(--s-4);
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  margin-bottom: var(--s-6);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: var(--r-pill);
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--fs-small);
+  line-height: 1.2;
+  cursor: pointer;
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition: transform .2s ease, box-shadow .2s ease,
+              border-color .2s ease, color .2s ease, background-color .2s ease;
+}
+.btn-primary {
+  background: var(--gradient);
+  color: var(--on-accent);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(139, 92, 246, .28);
+}
+.btn-secondary {
+  background: transparent;
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+.btn-secondary:hover {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+}
+
+/* Hero stats */
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-2);
+  max-width: 520px;
+}
+@media (max-width: 480px) {
+  .hero-stats { grid-template-columns: 1fr; }
+}
+.stat {
+  padding: var(--s-2);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+.stat b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.stat span {
+  font-size: var(--fs-label);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
+/* ============================================================
+   7. PROFILE CARD
+   ============================================================ */
+.profile-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  padding: var(--s-4);
+  align-self: start;
+  min-width: 0;
+}
+@media (max-width: 480px) {
+  .profile-card { padding: var(--s-3); }
+}
+.avatar {
+  width: 72px; height: 72px;
+  border-radius: var(--r-lg);
+  background: var(--gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--on-accent);
+  margin-bottom: var(--s-2);
+}
+.profile-card h3 { font-size: 1.25rem; margin-bottom: 4px; }
+.profile-card .sub {
+  color: var(--accent-2);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  margin-bottom: var(--s-3);
+}
+.facts { display: grid; }
+.fact {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-2);
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-small);
+  flex-wrap: wrap;
+}
+.fact dt { color: var(--text-muted); }
+.fact dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.fact a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, .25);
+  text-underline-offset: 3px;
+  transition: color .2s ease;
+}
+.fact a:hover { color: var(--accent-2); }
+
+/* ============================================================
+   8. SECTION HEADINGS
+   ============================================================ */
+.section-head { margin-bottom: var(--s-6); }
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--accent-2);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: var(--fs-label);
+  margin-bottom: 12px;
+}
+.eyebrow::before {
+  content: '';
+  width: 28px; height: 2px;
+  background: var(--gradient);
+  border-radius: 2px;
+}
+
+.section-title {
+  font-size: var(--fs-h2);
+  margin-bottom: 12px;
+}
+.section-sub {
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  max-width: 60ch;
+}
+
+.subsection-title {
+  font-size: 1.25rem;
+  margin: var(--s-8) 0 var(--s-3);
+}
+
+/* ============================================================
+   9. TAGS & STACK PILLS
+   ============================================================ */
+.tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  background: rgba(6, 182, 212, .12);
+  border: 1px solid rgba(6, 182, 212, .30);
+  color: var(--text);
+  font-size: var(--fs-label);
+  font-weight: 600;
+  letter-spacing: .02em;
+  line-height: 1.4;
+}
+.tag-accent {
+  background: rgba(139, 92, 246, .14);
+  border-color: rgba(139, 92, 246, .35);
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.stack span {
+  padding: 4px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-label);
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* ============================================================
+   10. FEATURED CASE STUDIES
+   ============================================================ */
+.featured-list {
+  display: grid;
+  gap: var(--s-5);
+}
+.featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-5);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  padding: var(--s-5);
+  transition: border-color .2s ease;
+}
+.featured:hover { border-color: var(--border-strong); }
+
+@media (min-width: 901px) {
+  .featured:has(.featured-media:not([hidden])) {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: start;
+  }
+}
+@media (max-width: 480px) {
+  .featured { padding: var(--s-3); }
+}
+
+.featured-content { max-width: 68ch; min-width: 0; }
+.featured h3 {
+  font-size: clamp(1.4rem, 2.4vw, 1.75rem);
+  margin: 12px 0 8px;
+}
+.featured-problem {
+  color: var(--text-muted);
+  margin-bottom: var(--s-2);
+}
+.featured-label {
+  font-family: var(--font-display);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.featured-built {
+  display: grid;
+  gap: 8px;
+  margin-bottom: var(--s-2);
+}
+.featured-built li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+.featured-built li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .55em;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent-2);
+}
+.featured .stack { margin: var(--s-2) 0; }
+
+.featured-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+  margin-top: var(--s-3);
+}
+
+.featured-media {
+  border-radius: var(--r-lg);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: var(--surface);
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.featured-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ============================================================
+   11. PROJECT CARDS
+   ============================================================ */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+@media (max-width: 600px) {
+  .project-grid { grid-template-columns: 1fr; }
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  transition: transform .2s ease, border-color .2s ease;
+}
+.project-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+}
+.project-card h4 {
+  font-size: 1.05rem;
+  line-height: 1.3;
+}
+.project-card p {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+.project-card .stack { margin: 0; }
+
+.project-points {
+  display: grid;
+  gap: 6px;
+}
+.project-points li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: var(--fs-label);
+  line-height: 1.6;
+}
+.project-points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .6em;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--accent-2);
+}
+
+.project-link {
+  margin-top: auto;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  color: var(--accent-2);
+}
+.project-link:hover { text-decoration: underline; }
+
+/* ============================================================
+   12. COMPACT LIST
+   ============================================================ */
+.compact-list {
+  margin-top: var(--s-6);
+  border-top: 1px solid var(--border);
+}
+.compact-item {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px var(--s-2);
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+.compact-item > div { min-width: 0; }
+.compact-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 2px;
+}
+.compact-desc {
+  color: var(--text-muted);
+  font-size: var(--fs-label);
+  line-height: 1.5;
+  max-width: 60ch;
+}
+.compact-meta {
+  color: var(--text-muted);
+  font-size: var(--fs-label);
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .compact-meta { white-space: normal; }
+}
+
+/* ============================================================
+   13. EXPERIENCE TIMELINE
+   ============================================================ */
+.timeline { display: grid; gap: var(--s-5); }
+
+.job {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: var(--s-3);
+  padding-left: var(--s-3);
+  border-left: 2px solid var(--border);
+  transition: border-color .2s ease;
+}
+.job:hover { border-color: var(--accent); }
+@media (max-width: 700px) {
+  .job { grid-template-columns: 1fr; gap: 8px; }
+}
+
+.job-when {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.job h3 { font-size: var(--fs-h3); margin-bottom: 4px; }
+.job-org {
+  color: var(--accent-2);
+  font-weight: 600;
+  font-size: var(--fs-small);
+}
+.job ul {
+  margin-top: 12px;
+  display: grid;
+  gap: 6px;
+}
+.job li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+.job li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: .55em;
+  width: 5px; height: 5px;
+  border-radius: 50%;
+  background: var(--accent-2);
+}
+
+/* ============================================================
+   14. SKILLS
+   ============================================================ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-5) var(--s-6);
+}
+@media (max-width: 700px) {
+  .skills-grid { grid-template-columns: 1fr; }
+}
+
+.skill-group h4 {
+  font-family: var(--font-display);
+  font-size: var(--fs-label);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--accent-2);
+  margin-bottom: var(--s-2);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill {
+  padding: 6px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-small);
+  color: var(--text);
+  background: var(--surface);
+  line-height: 1.4;
+}
+
+/* ============================================================
+   15. ABOUT
+   ============================================================ */
+.about-text {
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  max-width: 70ch;
+  margin-bottom: var(--s-6);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+@media (max-width: 860px) {
+  .about-grid { grid-template-columns: 1fr; }
+}
+
+.about-item {
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  border-top: 2px solid var(--accent);
+}
+.about-item:nth-child(2) { border-top-color: var(--accent-2); }
+.about-item:nth-child(3) { border-top-color: var(--accent); }
+.about-item h3 { font-size: 1.05rem; margin: 10px 0 6px; }
+.about-item p {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   16. EDUCATION
+   ============================================================ */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-3);
+}
+@media (max-width: 820px) {
+  .edu-grid { grid-template-columns: 1fr; }
+}
+
+.edu-item {
+  padding: var(--s-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+.edu-when {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.edu-item h3 { font-size: var(--fs-h3); margin-bottom: 4px; }
+.edu-org {
+  color: var(--accent-2);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  margin-bottom: 12px;
+}
+.cgpa {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+  margin-right: 8px;
+}
+.edu-item p {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   17. CERTIFICATIONS
+   ============================================================ */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--s-5);
+}
+@media (max-width: 700px) {
+  .cert-grid { grid-template-columns: 1fr; }
+}
+
+.cert-item {
+  display: flex;
+  gap: var(--s-2);
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+}
+.cert-item .tag { flex-shrink: 0; align-self: flex-start; }
+.cert-item h4 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+.cert-item p {
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   18. CONTACT
+   ============================================================ */
+.contact-panel {
+  text-align: center;
+  padding: clamp(40px, 7vw, 72px) var(--s-4);
+  border-radius: var(--r-xl);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+@media (max-width: 480px) {
+  .contact-panel { padding: var(--s-4) var(--s-3); }
+}
+.contact-panel h2 {
+  font-size: var(--fs-h2);
+  margin-bottom: 12px;
+}
+.contact-panel p {
+  color: var(--text-muted);
+  max-width: 52ch;
+  margin: 0 auto var(--s-4);
+}
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-2);
+}
+
+/* ============================================================
+   19. FOOTER
+   ============================================================ */
+.site-footer {
+  padding: var(--s-4) 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--text-muted);
+  font-size: var(--fs-small);
+}
+
+/* ============================================================
+   20. SCROLL REVEAL (subtle, composable)
+   ============================================================ */
+.reveal {
+  opacity: 0;
+  translate: 0 20px;
+  transition: opacity .6s ease, translate .6s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* ============================================================
+   21. RESPONSIVE NAV
+   ============================================================ */
+@media (max-width: 1024px) {
+  .nav-links a {
+    font-size: var(--fs-label);
+    padding: 8px 10px;
+  }
+  .nav-cta, .nav-resume {
+    padding: 9px 14px !important;
+    font-size: var(--fs-label);
+  }
+}
+@media (max-width: 960px) {
+  .logo-full { display: none; }
+  .logo-short {
+    display: inline;
+    font-family: var(--font-display);
+    font-weight: 800;
+  }
+}
+@media (max-width: 820px) {
+  .menu-toggle { display: inline-flex; }
+  .nav-links {
+    position: absolute;
+    top: var(--nav-h);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: var(--s-2) var(--s-3) var(--s-3);
+    background: rgba(5, 5, 7, 0.98);
+    border-bottom: 1px solid var(--border);
+    opacity: 0;
+    visibility: hidden;
+    translate: 0 -8px;
+    transition: opacity .2s ease, translate .2s ease, visibility .2s;
+  }
+  .nav-links.open {
+    opacity: 1;
+    visibility: visible;
+    translate: 0 0;
+  }
+  .nav-links a {
+    padding: 14px 12px;
+    font-size: 1rem;
+    border-radius: var(--r-sm);
+  }
+  .nav-links .nav-cta,
+  .nav-links .nav-resume {
+    text-align: center;
+    margin-top: 4px;
+    padding: 14px 18px !important;
+  }
+  .nav-links li { display: block; }
+}
+
+/* ============================================================
+   22. REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; translate: 0; }
+}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap bar"><a class="logo" href="#home">Muhammad Sharafat</a>
-<button class="menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-<nav class="links" id="nav-links" aria-label="Main"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><!-- TODO: add resume PDF path to href, then remove "hidden" --><a class="btn primary" href="" hidden download>Download Resume</a></nav></div></header>
-<main id="main" tabindex="-1">
-<div class="hero" id="home"><div class="wrap">
-<h1>Muhammad Sharafat</h1>
-<p class="role">Software Engineer · Android &amp; Flutter Developer · AI Builder</p>
-<p class="lede">BSIT graduate from the University of the Punjab, building Kotlin and Flutter apps and AI systems. Open to full-time Software Engineer roles.</p>
-<p class="btns"><a class="btn primary" href="#projects">View My Projects</a><a class="btn" href="#contact">Get in Touch</a><!-- TODO: add resume PDF path to href, then remove "hidden" --><a class="btn" href="" hidden download>Download Resume</a></p>
-</div></div>
-<section id="projects"><div class="wrap"><h2>Projects</h2><p class="sub">AI systems built end to end, plus the mobile apps around them.</p>
-<article class="case"><div><h3>SEHAT — AI-Powered Medical Assistant (Final Year Project)</h3>
-<!-- TODO: add the problem SEHAT solves (2–3 lines), then remove "hidden" -->
-<div hidden><h4>Problem</h4><p></p></div>
-<h4>What I built</h4><p>An AI medical assistant using RAG architecture over indexed WHO medical documents to provide health guidance in English and Roman Urdu.</p>
-<ul><li>Hybrid retrieval: Neo4j vector search + BM25 keyword search.</li><li>Citation-backed answers via Groq LLM for fast response times.</li></ul><h4>Stack</h4><p class="stack">Python · RAG · Neo4j · Groq LLM · BM25</p>
-<!-- TODO: add SEHAT Live Demo and GitHub URLs, then remove "hidden" -->
-<p class="btns"><a class="btn primary" href="" hidden target="_blank" rel="noopener">Live Demo</a><a class="btn" href="" hidden target="_blank" rel="noopener">GitHub</a></p></div>
-<!-- TODO: add SEHAT screenshot (set src), then remove "hidden" -->
-<img class="shot" hidden alt="Screenshot of the SEHAT app" width="1280" height="800" data-file="sehat.png">
-</article>
-<article class="case"><div><h3>AI Stitchifier</h3>
-<h4>Problem</h4><p>Women buying unstitched fabric want to see it as a stitched dress.</p>
-<h4>What I built</h4><p>A web app for women buying unstitched fabric: pick from 5 catalog fabrics and 3 designs (Angrakha, Straight Kurti, Long Maxi) and see the fabric as a stitched dress, with prices, an AI Fashion Stylist and a 3-step shopping wizard.</p>
-<ul><li>Deployed live on Streamlit Community Cloud; code on GitHub.</li><li>Gemini image generation with cached previews for instant results.</li></ul><h4>Stack</h4><p class="stack">Python · Streamlit · Google Gemini</p>
-<!-- TODO: add AI Stitchifier Live Demo and GitHub URLs, then remove "hidden" -->
-<p class="btns"><a class="btn primary" href="" hidden target="_blank" rel="noopener">Live Demo</a><a class="btn" href="" hidden target="_blank" rel="noopener">GitHub</a></p></div>
-<!-- TODO: add AI Stitchifier screenshot (set src), then remove "hidden" -->
-<img class="shot" hidden alt="Screenshot of the AI Stitchifier app" width="1280" height="800" data-file="stitchifier.png">
-</article>
-<div class="grid"><article class="card"><h3>Food Delivery App — Role-Based</h3><div class="stack">Android · Firestore · osmdroid</div>
-<p>Complete food delivery app with three roles — Customer, Restaurant and Rider — each with its own account and workflow.</p>
-<ul><li>Live order and delivery tracking; rider location via Foreground Service + FusedLocationProviderClient (3s interval, 2m filter).</li><li>Rider's live position on the customer's map using Firestore snapshot listeners and osmdroid.</li><li>Firestore Transactions stop multiple riders claiming the same order; Haversine formula for distances.</li></ul>
-<!-- TODO: add GitHub URL for Food Delivery App, then remove "hidden" -->
-<a class="more" href="" hidden target="_blank" rel="noopener" aria-label="Food Delivery App on GitHub">GitHub</a></article><article class="card"><h3>Health & Lifestyle Disease Risk Classifier</h3><div class="stack">Python · pandas · scikit-learn · XGBoost · SMOTE</div>
-<p>Classifier predicting healthy vs diseased from ~100,000 rows and 48 lifestyle/physiological features.</p>
-<ul><li>Column-appropriate imputation and SMOTE balancing for class imbalance.</li><li>Best model: Logistic Regression at 88.2% accuracy (F1 0.92 healthy, 0.80 diseased).</li></ul>
-<!-- TODO: add GitHub URL for Health & Lifestyle Disease Risk Classifier, then remove "hidden" -->
-<a class="more" href="" hidden target="_blank" rel="noopener" aria-label="Health & Lifestyle Disease Risk Classifier on GitHub">GitHub</a></article><article class="card"><h3>LinguaTalk — Multilingual Voice Translator</h3><div class="stack">Kotlin · XML · Google ML Kit · SpeechRecognizer</div>
-<p>Real-time, bidirectional speech-to-speech translation app supporting multiple languages, including English and Arabic, using ML Kit and Android SpeechRecognizer for STT/TTS.</p>
-<!-- TODO: add GitHub URL for LinguaTalk, then remove "hidden" -->
-<a class="more" href="" hidden target="_blank" rel="noopener" aria-label="LinguaTalk on GitHub">GitHub</a></article><article class="card"><h3>Calorie Tracker</h3><div class="stack">Kotlin · Android SDK · View Binding · Retrofit</div>
-<p>Calorie tracking app with an onboarding flow (goal, age, gender, activity, height, weight) and food search via the USDA FoodData Central API through Retrofit.</p>
-<!-- TODO: add GitHub URL for Calorie Tracker, then remove "hidden" -->
-<a class="more" href="" hidden target="_blank" rel="noopener" aria-label="Calorie Tracker on GitHub">GitHub</a></article><article class="card"><h3>Hostel Management System</h3><div class="stack">Java · Android Studio · SQLite</div>
-<p>Role-based app for Warden, Housemaster and Houseboy users: room allocation, attendance records and maintenance tracking on a designed SQLite data layer.</p>
-<!-- TODO: add GitHub URL for Hostel Management System, then remove "hidden" -->
-<a class="more" href="" hidden target="_blank" rel="noopener" aria-label="Hostel Management System on GitHub">GitHub</a></article><article class="card"><h3>Memento — Note-Taking App</h3><div class="stack">Flutter · Dart · SQLite · Provider</div>
-<p>Cross-platform note app with rich text editing and category tagging, fully offline with local storage and push notifications.</p>
-<!-- TODO: add GitHub URL for Memento, then remove "hidden" -->
-<a class="more" href="" hidden target="_blank" rel="noopener" aria-label="Memento on GitHub">GitHub</a></article></div>
-<h3 class="minor-title">Smaller apps</h3><ul class="minor">
-<li><b>BMI Calculator</b> (Flutter, Dart): real-time BMI calculation, health category classifications, responsive layout.</li>
-<li><b>iOS-Style Calculator</b> (Java, Android Studio)</li><li><b>To-Do List Web App</b> (Java Servlets, HTML/CSS/JS)</li><li><b>To-Do List Android App</b> (Java, SQLite)</li></ul></div></section>
-<section id="experience"><div class="wrap">
-<h2>Experience</h2>
-<div class="tl">
-<article class="job"><div class="when">Sep 2026 – Nov 2026<br>Lahore, Pakistan</div><div>
-<h3>Kotlin Developer Intern — MIS Department</h3><div class="org">Akhuwat, Head Office</div>
-<ul><li>Worked in the Management Information Systems (MIS) department on Kotlin-based internal systems.</li><li>Contributed to the MIS Credit App for Loan, a live project, as an Android (Kotlin) developer.</li></ul></div></article>
-<article class="job"><div class="when">2025<br>Remote</div><div>
-<h3>Flutter Developer Intern</h3><div class="org">DevelopersHub</div>
-<ul><li>Delivered multiple mobile application features on schedule within sprint deadlines, meeting acceptance criteria.</li><li>Improved app startup time through lazy loading and optimized widget-tree restructuring.</li></ul></div></article>
-<article class="job"><div class="when">2024 – 2025<br>Remote</div><div>
-<h3>Flutter Developer Intern</h3><div class="org">Apprythm</div>
-<ul><li>Built and shipped two Flutter apps (BMI Calculator, Memento), covering the full development lifecycle from UI design to deployment.</li><li>Engineered reusable widget components with shared state management, reducing UI build time across projects.</li></ul></div></article>
-</div></div></section>
-<section id="skills"><div class="wrap">
-<h2>Skills</h2>
-<div class="skills">
-<div class="card skill"><h3>Languages</h3><div class="pills"><span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">Dart</span><span class="pill">Python</span><span class="pill">C++</span><span class="pill">C#</span><span class="pill">JavaScript</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">SQL</span></div></div>
-<div class="card skill"><h3>Mobile & Frameworks</h3><div class="pills"><span class="pill">Flutter</span><span class="pill">Android SDK</span><span class="pill">Jetpack</span><span class="pill">View Binding</span><span class="pill">Retrofit</span><span class="pill">Google ML Kit</span><span class="pill">Provider</span><span class="pill">osmdroid</span><span class="pill">.NET</span><span class="pill">Java Servlets</span></div></div>
-<div class="card skill"><h3>AI / Data</h3><div class="pills"><span class="pill">RAG Architecture</span><span class="pill">Neo4j</span><span class="pill">Groq LLM</span><span class="pill">BM25</span><span class="pill">Hybrid Retrieval</span><span class="pill">scikit-learn</span><span class="pill">XGBoost</span><span class="pill">SMOTE</span><span class="pill">Firebase / Firestore</span><span class="pill">SQLite</span><span class="pill">MySQL</span></div></div>
-<div class="card skill"><h3>Tools & Soft Skills</h3><div class="pills"><span class="pill">Android Studio</span><span class="pill">VS Code</span><span class="pill">Visual Studio 2022</span><span class="pill">Git / GitHub</span><span class="pill">Streamlit</span><span class="pill">Problem Solving</span><span class="pill">Team Collaboration</span><span class="pill">Communication</span><span class="pill">Adaptability</span><span class="pill">Time Management</span></div></div>
-</div></div></section>
-<section id="about"><div class="wrap">
-<h2>About</h2><div class="split"><div><p class="lead">Builder first. I learn by shipping.</p>
-<p class="sec-sub">My background is mobile development: three internships across Flutter and Kotlin/Android, including contributing to a live MIS Credit App at Akhuwat. Alongside that, I build AI systems end to end — retrieval-augmented generation, hybrid search, and LLM-powered products. I like work where a running product is the proof: an app in someone's hand, or a model measured on a held-out set. I'm now seeking a full-time Software Engineer role where I can learn from experienced professionals and grow through real projects.</p>
-</div><aside class="profile-card">
-<div class="avatar" aria-hidden="true">MS</div><h3>Muhammad Sharafat</h3><div class="sub">Lahore, Pakistan</div>
-<div class="fact"><span>Degree</span><b>BS Information Technology</b></div>
-<div class="fact"><span>University</span><b>University of the Punjab</b></div>
-<div class="fact"><span>Core Stack</span><b>Kotlin · Flutter · Firebase</b></div>
-<div class="fact"><span>AI Stack</span><b>Python · RAG · Neo4j · Groq</b></div>
-<div class="fact"><span>Email</span><b><a href="mailto:muhammadsharafat7066@gmail.com">muhammadsharafat7066@gmail.com</a></b></div>
-<div class="fact"><span>Phone</span><b><a href="tel:+923260468249">+92 326 0468249</a></b></div>
-</aside></div><div class="areas">
-<div class="area"><h3>Android & Flutter</h3><p>Native Android in Kotlin/Java and cross-platform apps in Flutter/Dart, from UI design to deployment, with Firebase, SQLite and REST APIs.</p></div>
-<div class="area"><h3>RAG & LLM Systems</h3><p>Retrieval-augmented generation over real documents: vector search + BM25 hybrid retrieval, Neo4j, Groq LLM and citation-backed answers.</p></div>
-<div class="area"><h3>Location & Live Data</h3><p>Role-based multi-user apps with live tracking, Firestore snapshot listeners, foreground services and map rendering with osmdroid.</p></div>
-</div></div></section>
-<section id="education"><div class="wrap">
-<h2>Education</h2>
-<div class="edu">
-<article class="card"><div class="when">Nov 2022 – Jun 2026 · Lahore, Pakistan</div>
-<h3>Bachelor of Science in Information Technology</h3><div class="org">University of the Punjab</div>
-<p><span class="cgpa">3.10 / 4.00</span> &nbsp;CGPA (74.12%)</p>
-<p>Relevant coursework: Programming Fundamentals, OOP, Data Structures & Algorithms, Software Engineering, Operating Systems, Database Systems, Artificial Intelligence.</p></article>
-<article class="card"><div class="when">2021 · Ahmad Pur Sial, Jhang</div>
-<h3>Intermediate in Computer Science (ICS)</h3><div class="org">Educators</div>
-<p>Computer Science stream, building the foundation for my BSIT degree.</p></article>
-</div></div></section>
-<section id="certifications"><div class="wrap">
-<h2>Certifications and achievements</h2>
-<div class="grid">
-<article class="card"><span class="tag ai">Achievement</span><h3>ASPIRE Pakistan — 100% Scores</h3><p>Scored 100% (60/60) in Pak Angels C12 Quiz 3 and Quiz 4 (Advanced RAG & Enterprise AI).</p></article>
-<article class="card"><span class="tag">Course</span><h3>Python Programming Course</h3><p>Completed a Python Programming course organized by Akhuwat Finland, Pakistan.</p></article>
-<article class="card"><span class="tag">Course</span><h3>Data Analyst Course</h3><p>Completed a Data Analyst course organized by Leverify, Pakistan.</p></article>
-<article class="card"><span class="tag hot">Competition</span><h3>Programming Competition</h3><p>Participated in the Programming Competition organized at Arfa Karim Tower, Lahore.</p></article>
-<article class="card"><span class="tag hot">Award</span><h3>Sports Champion Certificate</h3><p>Awarded a Sports Champion Certificate by Akhuwat, Pakistan.</p></article>
-</div></div></section>
-<section id="contact"><div class="wrap"><div class="contact">
-<h2>Contact</h2>
-<p>I'm open to full-time Software Engineer, Android, Flutter and AI roles — onsite in Lahore or remote. The fastest way to reach me is email or WhatsApp.</p>
-<div class="clinks">
-<a class="btn primary" href="mailto:muhammadsharafat7066@gmail.com">Email Me</a>
-<a class="btn" href="https://www.linkedin.com/in/muhammad-sharafat" target="_blank" rel="noopener">LinkedIn</a>
-<a class="btn" href="https://github.com/muhammad-sharafat-727" target="_blank" rel="noopener">GitHub</a>
-<a class="btn" href="tel:+923260468249">+92 326 0468249</a>
-</div></div></div></section>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a class="logo" href="#home" aria-label="Muhammad Sharafat — home">
+      <span class="logo-full">Muhammad <b>Sharafat</b></span>
+      <span class="logo-short" aria-hidden="true">MS</span>
+    </a>
+
+    <button class="menu-toggle" type="button"
+            aria-expanded="false" aria-controls="nav-menu"
+            aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <!-- TODO: Add Resume PDF URL, then remove hidden from this link -->
+      <li><a class="nav-resume" href="#" hidden>Resume</a></li>
+      <li><a class="nav-cta" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="home" class="hero">
+    <div class="wrap hero-grid">
+
+      <div>
+        <p class="badge"><span class="dot" aria-hidden="true"></span> Open to full-time Software Engineer roles</p>
+
+        <h1>Hi, I'm <span class="grad">Muhammad Sharafat</span></h1>
+
+        <p class="role">Software Engineer · Android &amp; Flutter Developer · AI Builder</p>
+
+        <p class="lede">
+          BSIT graduate from the University of the Punjab with three internships in
+          Kotlin/Android and Flutter development. I build mobile apps and AI systems
+          like SEHAT and AI Stitchifier.
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <!-- TODO: Add Resume PDF URL, then remove hidden from this link -->
+          <a class="btn btn-secondary" href="#" hidden>Download Resume</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat"><b>3</b><span>Internships</span></div>
+          <div class="stat"><b>10+</b><span>Projects Built</span></div>
+          <div class="stat"><b>3.10</b><span>CGPA / 4.00</span></div>
+        </div>
+      </div>
+
+      <aside class="profile-card" aria-label="Profile summary">
+        <div class="avatar" aria-hidden="true">MS</div>
+        <h3>Muhammad Sharafat</h3>
+        <p class="sub">Lahore, Pakistan</p>
+
+        <dl class="facts">
+          <div class="fact"><dt>Degree</dt><dd>BS Information Technology</dd></div>
+          <div class="fact"><dt>University</dt><dd>University of the Punjab</dd></div>
+          <div class="fact"><dt>Core Stack</dt><dd>Kotlin · Flutter · Firebase</dd></div>
+          <div class="fact"><dt>AI Stack</dt><dd>Python · RAG · Neo4j · Groq</dd></div>
+          <div class="fact"><dt>Email</dt><dd><a href="mailto:muhammadsharafat7066@gmail.com">muhammadsharafat7066@gmail.com</a></dd></div>
+          <div class="fact"><dt>Phone</dt><dd><a href="tel:+923260468249">+92 326 0468249</a></dd></div>
+        </dl>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS
+       ============================================================ -->
+  <section id="projects" class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <p class="eyebrow">Projects</p>
+        <h2 class="section-title">Selected work</h2>
+        <p class="section-sub">AI systems built end to end, plus the mobile apps around them.</p>
+      </div>
+
+      <!-- Featured case studies -->
+      <div class="featured-list reveal">
+
+        <!-- SEHAT -->
+        <article class="featured">
+          <div class="featured-content">
+            <span class="tag tag-accent">AI · Final Year Project</span>
+            <h3>SEHAT — AI-Powered Medical Assistant</h3>
+
+            <p class="featured-problem">
+              Health guidance needs to be reliable and grounded in authoritative sources,
+              in both English and Roman Urdu.
+            </p>
+
+            <h4 class="featured-label">What I built</h4>
+            <ul class="featured-built">
+              <li>RAG architecture over indexed WHO medical documents</li>
+              <li>Hybrid retrieval: Neo4j vector search + BM25 keyword search</li>
+              <li>Citation-backed answers via Groq LLM for fast response times</li>
+              <li>Health guidance in English and Roman Urdu</li>
+            </ul>
+
+            <div class="stack">
+              <span>Python</span><span>RAG</span><span>Neo4j</span><span>Groq LLM</span><span>BM25</span>
+            </div>
+
+            <div class="featured-actions">
+              <!-- TODO: Add SEHAT Live Demo URL (if available), then remove hidden -->
+              <a class="btn btn-primary" href="#" hidden>Live Demo</a>
+              <!-- TODO: Add SEHAT GitHub URL, then remove hidden -->
+              <a class="btn btn-secondary" href="#" hidden>GitHub</a>
+            </div>
+          </div>
+
+          <!-- TODO: Add SEHAT screenshot. Add an <img> with alt text, then remove hidden. -->
+          <figure class="featured-media" hidden>
+            <!-- <img src="/assets/sehat.png" alt="SEHAT AI medical assistant interface"> -->
+          </figure>
+        </article>
+
+        <!-- AI Stitchifier -->
+        <article class="featured">
+          <div class="featured-content">
+            <span class="tag tag-accent">AI · Live App</span>
+            <h3>AI Stitchifier</h3>
+
+            <p class="featured-problem">
+              Buying unstitched fabric online is hard without previewing how it will
+              look stitched.
+            </p>
+
+            <h4 class="featured-label">What I built</h4>
+            <ul class="featured-built">
+              <li>5 catalog fabrics and 3 designs (Angrakha, Straight Kurti, Long Maxi)</li>
+              <li>AI-generated stitched-dress previews with cached results</li>
+              <li>AI Fashion Stylist and a 3-step shopping wizard</li>
+              <li>Deployed live on Streamlit Community Cloud</li>
+            </ul>
+
+            <div class="stack">
+              <span>Python</span><span>Streamlit</span><span>Google Gemini</span>
+            </div>
+
+            <div class="featured-actions">
+              <!-- TODO: Add AI Stitchifier Live Demo URL, then remove hidden -->
+              <a class="btn btn-primary" href="#" hidden>Live Demo</a>
+              <!-- TODO: Add AI Stitchifier GitHub URL, then remove hidden -->
+              <a class="btn btn-secondary" href="#" hidden>GitHub</a>
+            </div>
+          </div>
+
+          <!-- TODO: Add AI Stitchifier screenshot. Add an <img> with alt text, then remove hidden. -->
+          <figure class="featured-media" hidden>
+            <!-- <img src="/assets/ai-stitchifier.png" alt="AI Stitchifier dress preview interface"> -->
+          </figure>
+        </article>
+
+      </div>
+
+      <!-- More projects -->
+      <h3 class="subsection-title reveal">More projects</h3>
+
+      <div class="project-grid reveal">
+
+        <!-- Food Delivery -->
+        <article class="project-card">
+          <span class="tag">Mobile · Real-Time</span>
+          <h4>Food Delivery App — Role-Based</h4>
+          <div class="stack">
+            <span>Android</span><span>Firestore</span><span>osmdroid</span>
+          </div>
+          <p>Complete food delivery app with three roles — Customer, Restaurant and Rider — each with its own account and workflow.</p>
+          <ul class="project-points">
+            <li>Live order and delivery tracking; rider location via Foreground Service + FusedLocationProviderClient (3s interval, 2m filter).</li>
+            <li>Rider's live position on the customer's map using Firestore snapshot listeners and osmdroid.</li>
+            <li>Firestore Transactions stop multiple riders claiming the same order; Haversine formula for distances.</li>
+          </ul>
+          <!-- TODO: Add GitHub URL for Food Delivery App, then remove hidden -->
+          <a class="project-link" href="#" hidden>View code →</a>
+        </article>
+
+        <!-- Health Classifier -->
+        <article class="project-card">
+          <span class="tag">AI / ML</span>
+          <h4>Health &amp; Lifestyle Disease Risk Classifier</h4>
+          <div class="stack">
+            <span>Python</span><span>pandas</span><span>scikit-learn</span><span>XGBoost</span><span>SMOTE</span>
+          </div>
+          <p>Classifier predicting healthy vs diseased from ~100,000 rows and 48 lifestyle/physiological features.</p>
+          <ul class="project-points">
+            <li>Column-appropriate imputation and SMOTE balancing for class imbalance.</li>
+            <li>Best model: Logistic Regression at 88.2% accuracy (F1 0.92 healthy, 0.80 diseased).</li>
+          </ul>
+          <!-- TODO: Add GitHub URL for Health & Lifestyle Disease Risk Classifier, then remove hidden -->
+          <a class="project-link" href="#" hidden>View code →</a>
+        </article>
+
+        <!-- LinguaTalk -->
+        <article class="project-card">
+          <span class="tag">Mobile</span>
+          <h4>LinguaTalk — Multilingual Voice Translator</h4>
+          <div class="stack">
+            <span>Kotlin</span><span>XML</span><span>Google ML Kit</span><span>SpeechRecognizer</span>
+          </div>
+          <p>Real-time, bidirectional speech-to-speech translation app supporting multiple languages, including English and Arabic, using ML Kit and Android SpeechRecognizer for STT/TTS.</p>
+          <!-- TODO: Add GitHub URL for LinguaTalk, then remove hidden -->
+          <a class="project-link" href="#" hidden>View code →</a>
+        </article>
+
+        <!-- Calorie Tracker -->
+        <article class="project-card">
+          <span class="tag">Mobile</span>
+          <h4>Calorie Tracker</h4>
+          <div class="stack">
+            <span>Kotlin</span><span>Android SDK</span><span>View Binding</span><span>Retrofit</span>
+          </div>
+          <p>Calorie tracking app with an onboarding flow (goal, age, gender, activity, height, weight) and food search via the USDA FoodData Central API through Retrofit.</p>
+          <!-- TODO: Add GitHub URL for Calorie Tracker, then remove hidden -->
+          <a class="project-link" href="#" hidden>View code →</a>
+        </article>
+
+        <!-- Hostel Management -->
+        <article class="project-card">
+          <span class="tag">Mobile</span>
+          <h4>Hostel Management System</h4>
+          <div class="stack">
+            <span>Java</span><span>Android Studio</span><span>SQLite</span>
+          </div>
+          <p>Role-based app for Warden, Housemaster and Houseboy users: room allocation, attendance records and maintenance tracking on a designed SQLite data layer.</p>
+          <!-- TODO: Add GitHub URL for Hostel Management System, then remove hidden -->
+          <a class="project-link" href="#" hidden>View code →</a>
+        </article>
+
+        <!-- Memento -->
+        <article class="project-card">
+          <span class="tag">Mobile · Flutter</span>
+          <h4>Memento — Note-Taking App</h4>
+          <div class="stack">
+            <span>Flutter</span><span>Dart</span><span>SQLite</span><span>Provider</span>
+          </div>
+          <p>Cross-platform note app with rich text editing and category tagging, fully offline with local storage and push notifications.</p>
+          <!-- TODO: Add GitHub URL for Memento, then remove hidden -->
+          <a class="project-link" href="#" hidden>View code →</a>
+        </article>
+
+      </div>
+
+      <!-- Compact list -->
+      <ul class="compact-list reveal">
+        <li class="compact-item">
+          <div>
+            <span class="compact-name">BMI Calculator</span>
+            <p class="compact-desc">Flutter app with real-time BMI calculation, multiple health category classifications and a responsive layout.</p>
+          </div>
+          <span class="compact-meta">Flutter · Dart</span>
+        </li>
+        <li class="compact-item">
+          <div><span class="compact-name">iOS-Style Calculator</span></div>
+          <span class="compact-meta">Java · Android Studio</span>
+        </li>
+        <li class="compact-item">
+          <div><span class="compact-name">To-Do List Web App</span></div>
+          <span class="compact-meta">Java Servlets · HTML/CSS/JS</span>
+        </li>
+        <li class="compact-item">
+          <div><span class="compact-name">To-Do List Android App</span></div>
+          <span class="compact-meta">Java · SQLite</span>
+        </li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE
+       ============================================================ -->
+  <section id="experience" class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2 class="section-title">Where I've shipped</h2>
+      </div>
+
+      <div class="timeline reveal">
+
+        <article class="job">
+          <div class="job-when">Sep 2026 – Nov 2026<br>Lahore, Pakistan</div>
+          <div>
+            <h3>Kotlin Developer Intern — MIS Department</h3>
+            <p class="job-org">Akhuwat, Head Office</p>
+            <ul>
+              <li>Worked in the Management Information Systems (MIS) department on Kotlin-based internal systems.</li>
+              <li>Contributed to the MIS Credit App for Loan, a live project, as an Android (Kotlin) developer.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-when">2025<br>Remote</div>
+          <div>
+            <h3>Flutter Developer Intern</h3>
+            <p class="job-org">DevelopersHub</p>
+            <ul>
+              <li>Delivered multiple mobile application features on schedule within sprint deadlines, meeting acceptance criteria.</li>
+              <li>Improved app startup time through lazy loading and optimized widget-tree restructuring.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-when">2024 – 2025<br>Remote</div>
+          <div>
+            <h3>Flutter Developer Intern</h3>
+            <p class="job-org">Apprythm</p>
+            <ul>
+              <li>Built and shipped two Flutter apps (BMI Calculator, Memento), covering the full development lifecycle from UI design to deployment.</li>
+              <li>Engineered reusable widget components with shared state management, reducing UI build time across projects.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS
+       ============================================================ -->
+  <section id="skills" class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">My toolbox</h2>
+      </div>
+
+      <div class="skills-grid reveal">
+
+        <div class="skill-group">
+          <h4>Languages</h4>
+          <div class="pills">
+            <span class="pill">Kotlin</span><span class="pill">Java</span><span class="pill">Dart</span>
+            <span class="pill">Python</span><span class="pill">C++</span><span class="pill">C#</span>
+            <span class="pill">JavaScript</span><span class="pill">HTML</span><span class="pill">CSS</span>
+            <span class="pill">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Mobile &amp; Frameworks</h4>
+          <div class="pills">
+            <span class="pill">Flutter</span><span class="pill">Android SDK</span><span class="pill">Jetpack</span>
+            <span class="pill">View Binding</span><span class="pill">Retrofit</span><span class="pill">Google ML Kit</span>
+            <span class="pill">Provider</span><span class="pill">osmdroid</span><span class="pill">.NET</span>
+            <span class="pill">Java Servlets</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>AI / Data</h4>
+          <div class="pills">
+            <span class="pill">RAG Architecture</span><span class="pill">Neo4j</span><span class="pill">Groq LLM</span>
+            <span class="pill">BM25</span><span class="pill">Hybrid Retrieval</span><span class="pill">scikit-learn</span>
+            <span class="pill">XGBoost</span><span class="pill">SMOTE</span><span class="pill">Firebase / Firestore</span>
+            <span class="pill">SQLite</span><span class="pill">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Tools &amp; Soft Skills</h4>
+          <div class="pills">
+            <span class="pill">Android Studio</span><span class="pill">VS Code</span><span class="pill">Visual Studio 2022</span>
+            <span class="pill">Git / GitHub</span><span class="pill">Streamlit</span><span class="pill">Problem Solving</span>
+            <span class="pill">Team Collaboration</span><span class="pill">Communication</span>
+            <span class="pill">Adaptability</span><span class="pill">Time Management</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section id="about" class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <p class="eyebrow">About Me</p>
+        <h2 class="section-title">Builder first. I learn by shipping.</h2>
+      </div>
+
+      <p class="about-text reveal">
+        My background is mobile development: three internships across Flutter and
+        Kotlin/Android, including contributing to a live MIS Credit App at Akhuwat.
+        Alongside that, I build AI systems end to end — retrieval-augmented generation,
+        hybrid search, and LLM-powered products. I like work where a running product is
+        the proof: an app in someone's hand, or a model measured on a held-out set. I'm
+        now seeking a full-time Software Engineer role where I can learn from experienced
+        professionals and grow through real projects.
+      </p>
+
+      <div class="about-grid reveal">
+        <article class="about-item">
+          <span class="tag">Mobile</span>
+          <h3>Android &amp; Flutter</h3>
+          <p>Native Android in Kotlin/Java and cross-platform apps in Flutter/Dart, from UI design to deployment, with Firebase, SQLite and REST APIs.</p>
+        </article>
+        <article class="about-item">
+          <span class="tag tag-accent">Artificial Intelligence</span>
+          <h3>RAG &amp; LLM Systems</h3>
+          <p>Retrieval-augmented generation over real documents: vector search + BM25 hybrid retrieval, Neo4j, Groq LLM and citation-backed answers.</p>
+        </article>
+        <article class="about-item">
+          <span class="tag">Real-Time Apps</span>
+          <h3>Location &amp; Live Data</h3>
+          <p>Role-based multi-user apps with live tracking, Firestore snapshot listeners, foreground services and map rendering with osmdroid.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION
+       ============================================================ -->
+  <section id="education" class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <p class="eyebrow">Education</p>
+        <h2 class="section-title">Academic background</h2>
+      </div>
+
+      <div class="edu-grid reveal">
+        <article class="edu-item">
+          <p class="edu-when">Nov 2022 – Jun 2026 · Lahore, Pakistan</p>
+          <h3>Bachelor of Science in Information Technology</h3>
+          <p class="edu-org">University of the Punjab</p>
+          <p><span class="cgpa">3.10 / 4.00</span> CGPA (74.12%)</p>
+          <p>Relevant coursework: Programming Fundamentals, OOP, Data Structures &amp; Algorithms, Software Engineering, Operating Systems, Database Systems, Artificial Intelligence.</p>
+        </article>
+
+        <article class="edu-item">
+          <p class="edu-when">2021 · Ahmad Pur Sial, Jhang</p>
+          <h3>Intermediate in Computer Science (ICS)</h3>
+          <p class="edu-org">Educators</p>
+          <p>Computer Science stream, building the foundation for my BSIT degree.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATIONS
+       ============================================================ -->
+  <section id="certifications" class="section">
+    <div class="wrap">
+
+      <div class="section-head reveal">
+        <p class="eyebrow">Certifications &amp; Achievements</p>
+        <h2 class="section-title">Recognition</h2>
+      </div>
+
+      <div class="cert-grid reveal">
+
+        <article class="cert-item">
+          <span class="tag tag-accent">Achievement</span>
+          <div>
+            <h4>ASPIRE Pakistan — 100% Scores</h4>
+            <p>Scored 100% (60/60) in Pak Angels C12 Quiz 3 and Quiz 4 (Advanced RAG &amp; Enterprise AI).</p>
+          </div>
+        </article>
+
+        <article class="cert-item">
+          <span class="tag">Course</span>
+          <div>
+            <h4>Python Programming Course</h4>
+            <p>Completed a Python Programming course organized by Akhuwat Finland, Pakistan.</p>
+          </div>
+        </article>
+
+        <article class="cert-item">
+          <span class="tag">Course</span>
+          <div>
+            <h4>Data Analyst Course</h4>
+            <p>Completed a Data Analyst course organized by Leverify, Pakistan.</p>
+          </div>
+        </article>
+
+        <article class="cert-item">
+          <span class="tag">Competition</span>
+          <div>
+            <h4>Programming Competition</h4>
+            <p>Participated in the Programming Competition organized at Arfa Karim Tower, Lahore.</p>
+          </div>
+        </article>
+
+        <article class="cert-item">
+          <span class="tag">Award</span>
+          <div>
+            <h4>Sports Champion Certificate</h4>
+            <p>Awarded a Sports Champion Certificate by Akhuwat, Pakistan.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section id="contact" class="section">
+    <div class="wrap">
+
+      <div class="contact-panel reveal">
+        <h2>Let's build something together</h2>
+        <p>I'm open to full-time Software Engineer, Android, Flutter and AI roles — onsite in Lahore or remote. The fastest way to reach me is email or WhatsApp.</p>
+
+        <div class="contact-links">
+          <a class="btn btn-primary" href="mailto:muhammadsharafat7066@gmail.com">Email Me</a>
+          <a class="btn btn-secondary" href="tel:+923260468249">+92 326 0468249</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/muhammad-sharafat" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://github.com/muhammad-sharafat-727" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
 </main>
-<footer>© 2026 Muhammad Sharafat · Lahore, Pakistan · Built with HTML, CSS & JavaScript</footer>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 Muhammad Sharafat · Lahore, Pakistan · Built with HTML, CSS &amp; JavaScript</p>
+  </div>
+</footer>
+
 <script>
-const menu=document.querySelector('.menu'),links=document.getElementById('nav-links');
-const setMenu=o=>{links.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
-menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
-links.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){setMenu(false);menu.focus()}});
-const secs=[...document.querySelectorAll('main section[id]')];
-function spy(){let id='';for(const s of secs)if(s.getBoundingClientRect().top<=innerHeight*.35)id=s.id;
-if(scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-2)id='contact';
-links.querySelectorAll('a[href^="#"]').forEach(a=>{const on=a.hash==='#'+id;a.classList.toggle('active',on);on?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current')})}
-addEventListener('scroll',spy,{passive:true});addEventListener('resize',spy);spy();
+(function () {
+  'use strict';
+
+  /* ----------------------------------------------------------
+     Mobile menu — accessible toggle
+     ---------------------------------------------------------- */
+  var toggle = document.querySelector('.menu-toggle');
+  var menu   = document.getElementById('nav-menu');
+  var mq     = window.matchMedia('(max-width: 820px)');
+
+  function setMenu(open) {
+    if (!toggle || !menu) return;
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    menu.classList.toggle('open', open);
+  }
+
+  if (toggle && menu) {
+    toggle.addEventListener('click', function () {
+      var open = toggle.getAttribute('aria-expanded') === 'true';
+      setMenu(!open);
+    });
+
+    /* Close when a link is clicked (mobile only) */
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a') && mq.matches) setMenu(false);
+    });
+
+    /* Close on Escape and return focus to the toggle */
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('open')) {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+
+    /* Close if resized back to desktop */
+    var onResize = function () {
+      if (!mq.matches && menu.classList.contains('open')) setMenu(false);
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onResize);
+    else if (mq.addListener) mq.addListener(onResize);
+  }
+
+  /* ----------------------------------------------------------
+     Scroll reveal — subtle opacity + translate only
+     (parents only; never fights card hover transforms)
+     ---------------------------------------------------------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if ('IntersectionObserver' in window && !reduced) {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(function (el) { revealObserver.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ----------------------------------------------------------
+     Scroll spy — active nav link, cleared at hero
+     ---------------------------------------------------------- */
+  var sections = Array.prototype.slice.call(
+    document.querySelectorAll('main section[id]')
+  );
+  var navLinks = Array.prototype.slice.call(
+    document.querySelectorAll('.nav-links a[href^="#"]')
+  );
+
+  function updateSpy() {
+    var probe = window.innerHeight * 0.35;
+    var current = '';
+
+    for (var i = 0; i < sections.length; i++) {
+      var rect = sections[i].getBoundingClientRect();
+      if (rect.top <= probe && rect.bottom > probe) {
+        current = sections[i].id;
+        break;
+      }
+    }
+
+    navLinks.forEach(function (link) {
+      var href = link.getAttribute('href');
+      var isActive = current && current !== 'home' && href === '#' + current;
+      link.classList.toggle('active', !!isActive);
+      if (isActive) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) {
+      window.requestAnimationFrame(function () {
+        updateSpy();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll, { passive: true });
+  updateSpy();
+})();
 </script>
 </body>
 </html>
