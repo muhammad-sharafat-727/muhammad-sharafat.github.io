@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#08111F;--bg2:#0B1729;--card:rgba(148,197,255,.045);--card2:rgba(148,197,255,.07);--line:rgba(148,197,255,.14);--text:#F4F8FF;--muted:#A9BCD6;--dim:#7186A3;--blue:#38BDF8;--teal:#22D3EE;--orange:#FBBF24;--grad:linear-gradient(92deg,#38BDF8,#22D3EE);--r:20px}
+:root{--bg:#050507;--bg2:#0B1729;--card:rgba(148,197,255,.045);--card2:rgba(148,197,255,.07);--line:rgba(148,197,255,.14);--text:#FFFFFF;--muted:#A1A1AA;--dim:#7186A3;--blue:#8B5CF6;--teal:#06B6D4;--orange:#A78BFA;--grad:linear-gradient(92deg,#8B5CF6,#06B6D4);--r:20px}
 *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
 body{background:radial-gradient(900px 520px at 85% -5%,rgba(34,211,238,.14),transparent 60%),radial-gradient(820px 520px at -10% 8%,rgba(56,189,248,.18),transparent 60%),var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65}
 h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-.02em;line-height:1.15}
@@ -76,9 +76,28 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.86rem;border
 .card:hover::before{opacity:1}
 @media(min-width:881px){#projects .grid2 .card:first-child,#projects .grid2 .card:nth-child(3){grid-column:span 1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.hero .badge,.hero h1,.hero .role,.hero .lede,.hero .ctas,.hero .stats,.profile-card{opacity:1}}
+
+body::before,body::after{content:'';position:fixed;border-radius:50%;filter:blur(90px);z-index:-1;pointer-events:none}
+body::before{width:560px;height:560px;background:rgba(79,70,229,.16);top:-160px;right:-120px;animation:aurora 18s ease-in-out infinite alternate}
+body::after{width:520px;height:520px;background:rgba(14,165,233,.13);bottom:-180px;left:-140px;animation:aurora 22s ease-in-out infinite alternate-reverse}
+@keyframes aurora{from{transform:translate(0,0) scale(1)}to{transform:translate(-70px,60px) scale(1.15)}}
+#progressBar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:100}
+nav{inset:14px 16px auto;border:1px solid rgba(255,255,255,.1);border-radius:99px;background:rgba(10,10,15,.6);backdrop-filter:blur(20px);max-width:1140px;margin:auto;transition:.3s}
+nav.shrink{padding:0;box-shadow:0 18px 44px rgba(0,0,0,.45)}
+.marquee{overflow:hidden;padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);mask-image:linear-gradient(to right,transparent,black 15%,black 85%,transparent);-webkit-mask-image:linear-gradient(to right,transparent,black 15%,black 85%,transparent)}
+.marquee-track{display:flex;gap:14px;width:max-content;animation:scrollX 28s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scrollX{to{transform:translateX(-50%)}}
+.mq{font-family:'JetBrains Mono',monospace;font-size:.9rem;color:#D4D4D8;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.03);backdrop-filter:blur(12px);padding:10px 20px;border-radius:99px;white-space:nowrap}
+.badge,.profile-card{animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.card{transform-style:preserve-3d;will-change:transform}
+@media(hover:none){.card::before{display:none}}
+@media(prefers-reduced-motion:reduce){.marquee-track,body::before,body::after,.badge,.profile-card{animation:none!important}}
 </style>
 </head>
 <body>
+<div id="progressBar"></div>
 <nav><div class="navin"><a class="logo" href="#home">Muhammad <b>Sharafat</b></a>
 <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a class="hire" href="#contact">Hire Me</a></div></div></nav>
 
@@ -106,6 +125,7 @@ footer{padding:36px 0;text-align:center;color:var(--dim);font-size:.86rem;border
 </aside>
 </div></header>
 
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span class="mq">Kotlin</span><span class="mq">Flutter</span><span class="mq">Dart</span><span class="mq">Java</span><span class="mq">Python</span><span class="mq">Firebase</span><span class="mq">SQLite</span><span class="mq">RAG</span><span class="mq">Neo4j</span><span class="mq">Groq LLM</span><span class="mq">Retrofit</span><span class="mq">Google ML Kit</span><span class="mq">Android SDK</span><span class="mq">Git & GitHub</span><span class="mq">Streamlit</span><span class="mq">BM25</span><span class="mq">Kotlin</span><span class="mq">Flutter</span><span class="mq">Dart</span><span class="mq">Java</span><span class="mq">Python</span><span class="mq">Firebase</span><span class="mq">SQLite</span><span class="mq">RAG</span><span class="mq">Neo4j</span><span class="mq">Groq LLM</span><span class="mq">Retrofit</span><span class="mq">Google ML Kit</span><span class="mq">Android SDK</span><span class="mq">Git & GitHub</span><span class="mq">Streamlit</span><span class="mq">BM25</span></div></div>
 <section id="about"><div class="wrap">
 <div class="eyebrow">About Me</div><h2 class="sec-title">Builder first. I learn by shipping.</h2>
 <p class="sec-sub">My background is mobile development: three internships across Flutter and Kotlin/Android, including contributing to a live MIS Credit App at Akhuwat. Alongside that, I build AI systems end to end — retrieval-augmented generation, hybrid search, and LLM-powered products. I like work where a running product is the proof: an app in someone's hand, or a model measured on a held-out set. I'm now seeking a full-time Software Engineer role where I can learn from experienced professionals and grow through real projects.</p>
@@ -215,6 +235,13 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('section .card,section .job,.contact').forEach(el=>{el.classList.add('reveal');io.observe(el)});
 
 document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')}));
+
+const pb=document.getElementById('progressBar'),nv=document.querySelector('nav');
+addEventListener('scroll',()=>{const m=document.documentElement;pb.style.width=(m.scrollTop/(m.scrollHeight-m.clientHeight)*100)+'%';nv.classList.toggle('shrink',m.scrollTop>60)},{passive:true});
+if(matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+document.querySelectorAll('#projects .card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(900px) rotateX(${(-y*5).toFixed(2)}deg) rotateY(${(x*5).toFixed(2)}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>c.style.transform='')});
+document.querySelectorAll('.btn-p').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.28}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+}
 </script>
 </body>
 </html>
